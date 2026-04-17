@@ -1,0 +1,282 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Galvez, Rei Vince | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <header>
+      <h1>Galvez, Rei Vince A.</h1>
+      <p>BS Information Technology Student</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#websites">Sites</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <div class="about-layout">
+          <div class="about-left">
+            <img src="myphoto.jpg" class="profile-img" alt="Profile Photo" />
+          </div>
+          <div class="about-right">
+            <p>
+              Hello! My name is <strong>Galvez, Rei Vince A.</strong> I am currently studying Bachelor of Science in Information Technology at a local university. I enjoy programming and learning how websites and computer systems are created, and I'm always excited to build new things with code.
+            </p>
+            <p>
+              I like exploring new technologies and improving my skills in coding and web development. As a student, I am always trying to learn more and gain experience that can help me in the future. The world of technology is constantly evolving, and I want to be part of that change.
+            </p>
+            <p>
+              My goal is to become a skilled IT professional and create useful and innovative technology solutions that can help people in their daily lives. I believe technology has the power to make the world a better place, and I'm determined to contribute to that vision.
+            </p>
+            <div class="about-extra">
+              <p class="about-highlight">Currently Learning: Web Development | Skills: HTML, CSS, JavaScript | Goal: Become a Full-Stack Developer</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="hobbies">
+        <h2>My Hobbies</h2>
+        <div class="hobbies-grid">
+          <div class="hobby-item" onclick="toggleHobby(this)">
+            <div class="hobby-visual gaming-visual">
+              <svg width="80" height="80" viewBox="0 0 80 80">
+                <rect x="10" y="20" width="60" height="40" rx="8" fill="#1a1a2e" stroke="#8b5cf6" stroke-width="2"/>
+                <circle cx="25" cy="40" r="5" fill="#8b5cf6"/>
+                <circle cx="35" cy="40" r="5" fill="#8b5cf6"/>
+                <circle cx="45" cy="40" r="5" fill="#8b5cf6"/>
+                <circle cx="55" cy="40" r="5" fill="#8b5cf6"/>
+                <rect x="30" y="50" width="20" height="4" rx="2" fill="#6366f1"/>
+                <rect x="30" y="56" width="20" height="2" rx="1" fill="#6366f1"/>
+              </svg>
+            </div>
+            <h3>Gaming</h3>
+            <p class="hobby-preview">I love playing video games especially RPGs and strategy games.</p>
+            <div class="hobby-detail">
+              <div class="hobby-image gaming-image">
+                <svg width="100%" height="100%" viewBox="0 0 200 120">
+                  <rect width="200" height="120" fill="#16213e"/>
+                  <rect x="20" y="30" width="160" height="60" rx="8" fill="#1a1a2e" stroke="#8b5cf6" stroke-width="2"/>
+                  <circle cx="60" cy="60" r="8" fill="#8b5cf6"/>
+                  <circle cx="90" cy="60" r="8" fill="#ec4899"/>
+                  <circle cx="120" cy="60" r="8" fill="#8b5cf6"/>
+                  <circle cx="150" cy="60" r="8" fill="#06b6d4"/>
+                  <rect x="70" y="80" width="60" height="6" rx="3" fill="#6366f1" fill-opacity="0.5"/>
+                </svg>
+              </div>
+              <p>Gaming has been my favorite pastime since I was young. I love diving into epic RPG adventures, conquering challenging strategy games, and competing in online matches. </p>
+              <p>Gaming helps me relax after a long day of studying and challenges my problem-solving skills like no other hobby can. It teaches patience, strategic thinking, and quick decision-making.</p>
+              <p class="hobby-stats">Favorite Genres: RPG, Strategy, FPS | Platform: PC Gaming | Also enjoy: Mobile Games</p>
+            </div>
+            <svg class="hobby-arrow" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg>
+          </div>
+          <div class="hobby-item" onclick="toggleHobby(this)">
+            <div class="hobby-visual coding-visual">
+              <svg width="80" height="80" viewBox="0 0 80 80">
+                <rect x="10" y="15" width="60" height="50" rx="6" fill="#1a1a2e" stroke="#10b981" stroke-width="2"/>
+                <path d="M20 30 L30 40 L20 50 M35 55 L45 50 L35 45 M45 45 L55 55" stroke="#10b981" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <circle cx="55" cy="30" r="4" fill="#10b981"/>
+              </svg>
+            </div>
+            <h3>Coding</h3>
+            <p class="hobby-preview">I enjoy building applications and learning new programming.</p>
+            <div class="hobby-detail">
+              <div class="hobby-image coding-image">
+                <svg width="100%" height="100%" viewBox="0 0 200 120">
+                  <rect width="200" height="120" fill="#16213e"/>
+                  <rect x="20" y="20" width="160" height="80" rx="8" fill="#1a1a2e" stroke="#10b981" stroke-width="2"/>
+                  <path d="M30 45 L50 60 L30 75 M65 80 L85 60 L65 40 M110 45 L140 75" stroke="#10b981" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                  <rect x="140" y="30" width="25" height="25" rx="4" fill="none" stroke="#10b981" stroke-width="2"/>
+                  <text x="148" y="48" fill="#10b981" font-size="14" font-weight="bold">{ }</text>
+                </svg>
+              </div>
+              <p>Coding is both creative and logical - the perfect blend of art and science. I love the feeling of creating something from nothing, building websites, apps, and solving complex problems with elegant code.</p>
+              <p>There's something magical about turning an idea into reality through programming. I enjoy learning new languages and frameworks, and I'm always excited to tackle new coding challenges.</p>
+              <p class="hobby-stats">Languages: HTML, CSS, JavaScript, Python | Focus: Web Development | Love: Building Projects</p>
+            </div>
+            <svg class="hobby-arrow" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg>
+          </div>
+          <div class="hobby-item" onclick="toggleHobby(this)">
+            <div class="hobby-visual video-visual">
+              <svg width="80" height="80" viewBox="0 0 80 80">
+                <rect x="10" y="15" width="60" height="50" rx="6" fill="#1a1a2e" stroke="#ef4444" stroke-width="2"/>
+                <polygon points="35,30 55,40 35,50" fill="#ef4444"/>
+                <rect x="20" y="55" width="15" height="3" rx="1.5" fill="#ef4444"/>
+                <rect x="38" y="55" width="22" height="3" rx="1.5" fill="#ef4444" fill-opacity="0.5"/>
+              </svg>
+            </div>
+            <h3>Tech Videos</h3>
+            <p class="hobby-preview">I watch tech reviews, coding tutorials, and tech news.</p>
+            <div class="hobby-detail">
+              <div class="hobby-image video-image">
+                <svg width="100%" height="100%" viewBox="0 0 200 120">
+                  <rect width="200" height="120" fill="#16213e"/>
+                  <rect x="20" y="20" width="160" height="80" rx="8" fill="#1a1a2e" stroke="#ef4444" stroke-width="2"/>
+                  <polygon points="85,45 130,60 85,75" fill="#ef4444"/>
+                  <rect x="40" y="82" width="50" height="4" rx="2" fill="#ef4444"/>
+                  <rect x="95" y="82" width="65" height="4" rx="2" fill="#ef4444" fill-opacity="0.5"/>
+                </svg>
+              </div>
+              <p>Tech videos are my window to the latest innovations and trends in the technology world. I love watching product reviews, coding tutorials, and technology news to stay updated.</p>
+              <p>From understanding new frameworks to discovering innovative tools, these videos help me learn and grow as a developer. Some of my favorite content creators cover web development, programming tips, and gadget reviews.</p>
+              <p class="hobby-stats">Favorite: Coding Tutorials | Tech Reviews | Programming Streams | Also: Gadget Unboxings</p>
+            </div>
+            <svg class="hobby-arrow" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg>
+          </div>
+          <div class="hobby-item" onclick="toggleHobby(this)">
+            <div class="hobby-visual learning-visual">
+              <svg width="80" height="80" viewBox="0 0 80 80">
+                <rect x="10" y="45" width="60" height="8" rx="4" fill="#f59e0b"/>
+                <path d="M15 45 L15 20 L40 55 L65 20 L65 45" stroke="#f59e0b" stroke-width="3" fill="none"/>
+                <circle cx="15" cy="20" r="5" fill="#f59e0b"/>
+                <circle cx="40" cy="55" r="5" fill="#f59e0b"/>
+                <circle cx="65" cy="20" r="5" fill="#f59e0b"/>
+              </svg>
+            </div>
+            <h3>Learning</h3>
+            <p class="hobby-preview">I'm always eager to learn new skills in technology.</p>
+            <div class="hobby-detail">
+              <div class="hobby-image learning-image">
+                <svg width="100%" height="100%" viewBox="0 0 200 120">
+                  <rect width="200" height="120" fill="#16213e"/>
+                  <rect x="20" y="90" width="160" height="8" rx="4" fill="#f59e0b"/>
+                  <path d="M30 90 L30 30 L100 90 L170 30 L170 90" stroke="#f59e0b" stroke-width="4" fill="none"/>
+                  <circle cx="30" cy="30" r="10" fill="#f59e0b"/>
+                  <circle cx="100" cy="90" r="10" fill="#f59e0b"/>
+                  <circle cx="170" cy="30" r="10" fill="#f59e0b"/>
+                  <path d="M65 75 L85 85" stroke="#f59e0b" stroke-width="3"/>
+                  <path d="M135 45 L155 55" stroke="#f59e0b" stroke-width="3"/>
+                </svg>
+              </div>
+              <p>I'm always eager to learn new skills, especially in technology. The tech industry moves so fast, and continuous learning is essential to stay relevant and grow as a developer.</p>
+              <p>I believe learning should be a lifetime journey, not a destination. Every new skill I learn opens up doors to more possibilities and helps me become a better developer. My goal is to keep learning and growing every single day.</p>
+              <p class="hobby-stats">Goal: Master Full-Stack | Current Focus: Frontend & Backend | Always: Learning New Things</p>
+            </div>
+            <svg class="hobby-arrow" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="websites">
+        <h2>Favorite Websites</h2>
+        <div class="websites-grid">
+          <div class="website-card youtube" onclick="toggleInfo(this)">
+            <a href="https://www.youtube.com" target="_blank" onclick="event.stopPropagation()">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path fill="white" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </div>
+              <div class="title">YouTube</div>
+            </a>
+            <div class="arrow">▼</div>
+            <div class="info">
+              <p>My go-to platform for learning tutorials, tech reviews, and entertainment. I love watching programming tutorials and game reviews. It's my primary source for learning new coding concepts and staying updated with the latest tech trends.</p>
+              <p>From web development tutorials to gadget reviews, YouTube has everything. I've learned so much from this platform and continue to use it daily for my learning journey.</p>
+            </div>
+          </div>
+          <div class="website-card github" onclick="toggleInfo(this)">
+            <a href="https://github.com" target="_blank" onclick="event.stopPropagation()">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path fill="white" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </div>
+              <div class="title">GitHub</div>
+            </a>
+            <div class="arrow">▼</div>
+            <div class="info">
+              <p>The largest code hosting platform and developer's community. I use it to store my projects, collaborate with others, and explore incredible open source code from developers around the world.</p>
+              <p>GitHub is essential for version control and teamwork. It's where I showcase my work and learn from millions of other developers through their code.</p>
+            </div>
+          </div>
+          <div class="website-card w3schools" onclick="toggleInfo(this)">
+            <a href="https://www.w3schools.com" target="_blank" onclick="event.stopPropagation()">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path fill="white" d="M4.903 21.126H0L12.009 2.93l12.098 18.196H9.12l-3.098-4.867H4.903v4.867zm4.157-8.202h4.227l-2.098-3.29L9.06 12.924z"/></svg>
+              </div>
+              <div class="title">W3Schools</div>
+            </a>
+            <div class="arrow">▼</div>
+            <div class="info">
+              <p>My primary reference for web development. It's perfect for learning HTML, CSS, JavaScript, and other web technologies with clear, interactive examples that make learning easy.</p>
+              <p>W3Schools has been my go-to resource since I started coding. The Try it Yourself editor is amazing for practicing and seeing immediate results. It's perfect for quick references.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out to me through any of these platforms. I'm always happy to connect with fellow tech enthusiasts, potential collaborators, or anyone who wants to chat about technology and development!</p>
+        <div class="social-links">
+          <a href="mailto:galvezvince3@gmail.com" class="social-btn email">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <span>Email</span>
+            <span class="social-desc">galvezvince3@gmail.com</span>
+          </a>
+          <a href="https://www.facebook.com/Bins.on00" target="_blank" class="social-btn facebook">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+            <span>Facebook</span>
+            <span class="social-desc">Rei Vince Galvez</span>
+          </a>
+          <a href="https://www.instagram.com/bins.0_0/" target="_blank" class="social-btn instagram">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M7.8,2H16.2C18.7,2 20,3.3 20,5.8V18.2C20,20.7 18.7,22 16.2,22H7.8C5.3,22 4,20.7 4,18.2V5.8C4,3.3 5.3,2 7.8,2M7.6,4C6,4 4,6 4,7.6V16.4C4,18 6,20 7.6,20H16.4C18,20 20,18 20,16.4V7.6C20,6 18,4 16.4,4H7.6M17.25,5.5C17.94,5.5 18.5,6.06 18.5,6.75C18.5,7.44 17.94,8 17.25,8C16.56,8 16,7.44 16,6.75C16,6.06 16.56,5.5 17.25,5.5M12,7C13.66,7 15,8.34 15,10C15,11.66 13.66,13 12,13C10.34,13 9,11.66 9,10C9,8.34 10.34,7 12,7M12,9A1,1 0 0,0 11,10A1,1 0 0,0 12,11A1,1 0 0,0 13,10A1,1 0 0,0 12,9M18.5,16.5V20H5.5V16.5H18.5Z"/></svg>
+            <span>Instagram</span>
+            <span class="social-desc">@bins.0_0</span>
+          </a>
+          <a href="https://www.tiktok.com/@bins_on0?lang=en" target="_blank" class="social-btn tiktok">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M16 4C16.6 4 17 4.4 17 5V8.7C17 9.3 16.6 9.7 16 9.7C15.4 9.7 15 9.3 15 8.7V5C15 4.4 15.4 4 16 4M12 4C12.6 4 13 4.4 13 5V8C13 8.6 12.6 9 12 9C11.4 9 11 8.6 11 8V5C11 4.4 11.4 4 12 4M4 9V12.3C5.5 11.7 6.6 10.5 6.6 9C6.6 7.5 5.1 6 3.6 6C2.4 6 1.4 6.8 1.1 7.8L4 9M4 13V15.8C4 17.6 5.5 19 7.5 19C9.5 19 11 17.5 11 15.5V13H14V15.5C14 17.4 12.6 18.8 10.6 18.8C8.6 18.8 7.2 17.4 7.2 15.4V15.1L4 13M20 12.3V13H17V15C17 17.2 18.9 19 21.1 19C22.5 19 23.6 18 23.6 16.5C23.6 15 22.4 13.8 20.9 13.6L20 12.3Z"/></svg>
+            <span>TikTok</span>
+            <span class="social-desc">@bins_on0</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Galvez | Web Systems and Technologies</p>
+    </footer>
+
+    <script>
+      function toggleInfo(card) {
+        const wasActive = card.classList.contains('active');
+        const grid = card.closest('.websites-grid');
+        document.querySelectorAll('.website-card').forEach(c => c.classList.remove('active'));
+        grid.classList.remove('focused');
+        if (!wasActive) {
+          card.classList.add('active');
+          grid.classList.add('focused');
+        }
+      }
+      
+      function toggleHobby(item) {
+        const wasActive = item.classList.contains('active');
+        const grid = item.closest('.hobbies-grid');
+        document.querySelectorAll('.hobby-item').forEach(h => h.classList.remove('active'));
+        grid.classList.remove('focused');
+        if (!wasActive) {
+          item.classList.add('active');
+          grid.classList.add('focused');
+        }
+      }
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.1 });
+      
+      document.querySelectorAll('section').forEach(section => {
+        observer.observe(section);
+      });
+    </script>
+  </body>
+</html>
